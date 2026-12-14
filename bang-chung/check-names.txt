@@ -1,0 +1,5 @@
+Sai tên tệp: src/routes/checkList.js (chữ thường, nối bằng dấu _)
+Sai tên tệp: test/checkList.test.js (chữ thường, nối bằng dấu _)
+Sai đường dẫn route: GET /devices/checkList (chữ thường, nối bằng dấu -)
+Sai tên hàm xử lý: getCheckList cho GET /devices/checkList (bắt đầu bằng on)
+Kiểm tên: 4 chỗ sai.

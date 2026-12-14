@@ -1,0 +1,29 @@
+
+> device-api@1.1.0 check
+> node --test test/*.test.js && node scripts/check_names.js
+
+✔ GET /devices/checkList trả trạng thái từng mã, xếp theo mã (85.3764ms)
+✔ GET /devices/checkList ghi người đang mượn (5.198ms)
+✔ GET /devices trả 7 thiết bị, xếp theo mã (71.8019ms)
+✔ GET /devices?borrower= nam lọc theo người mượn (7.5417ms)
+✔ GET /devices/lt-10 nhận mã chữ thường (2.6832ms)
+✔ GET /devices/XX-9 trả lỗi 404 đúng khuôn (2.3961ms)
+✔ POST /devices/MC-1/borrow khi đang có người mượn trả 409 (9.2595ms)
+✔ POST /devices/lt-2/borrow rồi trả lại (8.3692ms)
+✔ normalizeCode bỏ khoảng trắng, viết hoa (0.9326ms)
+✔ compareCode xếp LT-2 trước LT-10 (0.925ms)
+✔ sameName không phân biệt hoa thường, khoảng trắng thừa (0.3246ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 239.2293
+Sai tên tệp: src/routes/checkList.js (chữ thường, nối bằng dấu _)
+Sai tên tệp: test/checkList.test.js (chữ thường, nối bằng dấu _)
+Sai đường dẫn route: GET /devices/checkList (chữ thường, nối bằng dấu -)
+Sai tên hàm xử lý: getCheckList cho GET /devices/checkList (bắt đầu bằng on)
+Kiểm tên: 4 chỗ sai.
+ma thoat npm run check: 1
